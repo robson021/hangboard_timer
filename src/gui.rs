@@ -142,7 +142,6 @@ impl HangboardApp {
                     if self.current_set < plan.number_of_sets {
                         self.set_phase(Phase::SetRest, plan.rest_time_between_sets, transition_at);
                     } else {
-                        audio_player::finish();
                         self.reset();
                     }
                 }

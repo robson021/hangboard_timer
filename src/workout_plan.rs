@@ -51,7 +51,6 @@ impl WorkoutPlan {
                 countdown_rest_between_sets(self.rest_time_between_sets);
             }
         }
-        audio_player::finish();
         println!("Workout done!");
         sleep_seconds(2);
     }

@@ -20,10 +20,6 @@ pub fn end_of_round() {
     play_sound(AudioNotification::RoundDone);
 }
 
-pub fn finish() {
-    play_sound(AudioNotification::Finish);
-}
-
 pub fn get_ready() {
     play_sound(AudioNotification::GetReady);
 }
